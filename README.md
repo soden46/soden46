@@ -171,8 +171,6 @@ Instead of using AI only for code generation, I'm exploring how AI coding assist
 
 ---
 
-# GitHub Stats Section
-
 ## 📊 GitHub Stats
 
 <p align="center">
