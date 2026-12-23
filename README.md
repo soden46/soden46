@@ -1,11 +1,11 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <img
+  <!-- <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7c3aed&height=220&section=header&text=Syarif%20Syarifuddin&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Laravel%20%26%20Odoo%20%E2%80%A2%20AI%20Engineering&descSize=17&descAlignY=60"
     width="100%"
     alt="Syarif Syarifuddin Header"
-  />
+  /> -->
 
   <!-- Animated Typing -->
   <a href="https://syarifsoden.my.id">
